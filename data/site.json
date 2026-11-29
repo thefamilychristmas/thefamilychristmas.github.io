@@ -1,0 +1,355 @@
+{
+  "year": 2026,
+  "event": {
+    "date": "",
+    "time": "",
+    "location": "",
+    "address": "",
+    "mapUrl": "",
+    "intro": "This year’s plans are still coming together. Check back for the date, time, and place.",
+    "notes": ""
+  },
+  "menuNote": "The Christmas menu is still being planned. Check back soon.",
+  "menu": [],
+  "people": [
+    {
+      "id": "adam",
+      "name": "Adam",
+      "reviewed": true,
+      "ornament": {
+        "x": 599,
+        "y": 195,
+        "size": 112
+      },
+      "items": [
+        {
+          "title": "Amazon Essentials Men’s Full-Zip Fleece Hooded Sweatshirt",
+          "kind": "gift",
+          "image": "assets/products/amazon-essentials-fleece-hoodie.jpg",
+          "imageSource": "https://m.media-amazon.com/images/I/71+DQ67yBVL._AC_SL1500_.jpg",
+          "notes": "Size XL · Preferred colors: Navy, Black, Charcoal, Dark Green, or Dark Blue",
+          "links": [{"url": "https://a.co/d/08uCjsnr"}]
+        }
+      ]
+    },
+    {
+      "id": "aubree",
+      "name": "Aubree",
+      "reviewed": true,
+      "ornament": {
+        "x": 448,
+        "y": 244,
+        "size": 100
+      },
+      "items": [
+        {
+          "title": "Aubree’s Amazon Wishlist",
+          "kind": "wishlist",
+          "image": "assets/products/aubree-wishlist-preview.jpg",
+          "imageSource": "https://m.media-amazon.com/images/I/31CE4qk5E3L._SS135_.jpg",
+          "notes": "Browse her full list on Amazon.",
+          "links": [{"url": "https://www.amazon.com/hz/wishlist/ls/37SRH67J2OTWP?ref_=wl_share"}]
+        }
+      ]
+    },
+    {
+      "id": "cameron",
+      "name": "Cameron",
+      "reviewed": true,
+      "ornament": {
+        "x": 764,
+        "y": 236,
+        "size": 100
+      },
+      "items": [
+        {
+          "title": "Cameron’s Amazon Wishlist",
+          "kind": "wishlist",
+          "image": "assets/products/cameron-wishlist-preview.jpg",
+          "imageSource": "https://m.media-amazon.com/images/I/41WY4aAoRLL._SS135_.jpg",
+          "notes": "Browse the full list on Amazon.",
+          "links": [{"url": "https://www.amazon.com/hz/wishlist/ls/3CDQN6ZC4QP75?ref_=wl_share"}]
+        }
+      ]
+    },
+    {
+      "id": "chris",
+      "name": "Chris",
+      "reviewed": false,
+      "ornament": {
+        "x": 332,
+        "y": 345,
+        "size": 100
+      },
+      "items": []
+    },
+    {
+      "id": "dale",
+      "name": "Dale",
+      "reviewed": false,
+      "ornament": {
+        "x": 514,
+        "y": 352,
+        "size": 100
+      },
+      "items": []
+    },
+    {
+      "id": "devan",
+      "name": "Devan",
+      "reviewed": false,
+      "ornament": {
+        "x": 674,
+        "y": 346,
+        "size": 100
+      },
+      "items": []
+    },
+    {
+      "id": "flora",
+      "name": "Flora",
+      "reviewed": false,
+      "ornament": {
+        "x": 834,
+        "y": 349,
+        "size": 100
+      },
+      "items": []
+    },
+    {
+      "id": "gage",
+      "name": "Gage",
+      "reviewed": true,
+      "ornament": {
+        "x": 253,
+        "y": 463,
+        "size": 100
+      },
+      "items": [
+        {
+          "title": "Gage’s Amazon Wishlist",
+          "kind": "wishlist",
+          "image": "assets/products/gage-wishlist-preview.jpg",
+          "imageSource": "https://m.media-amazon.com/images/I/41QziX3QteL._SS135_.jpg",
+          "notes": "Browse his full list on Amazon.",
+          "links": [{"url": "https://www.amazon.com/hz/wishlist/ls/1UPTL5MMPJNNV?ref_=wl_share"}]
+        }
+      ]
+    },
+    {
+      "id": "glenn",
+      "name": "Glenn",
+      "reviewed": false,
+      "ornament": {
+        "x": 426,
+        "y": 455,
+        "size": 100
+      },
+      "items": []
+    },
+    {
+      "id": "jamie",
+      "name": "Jamie",
+      "reviewed": true,
+      "ornament": {
+        "x": 598,
+        "y": 475,
+        "size": 100
+      },
+      "items": [
+        {
+          "title": "Jamie’s Amazon Wishlist",
+          "kind": "wishlist",
+          "image": "assets/products/jamie-wishlist-preview-v2.jpg",
+          "imageSource": "https://m.media-amazon.com/images/I/41nVN9EGw6L._SS135_.jpg",
+          "notes": "Browse the full list on Amazon.",
+          "links": [{"url": "https://www.amazon.com/hz/wishlist/ls/3DESBQRZSO06Y?ref_=wl_share"}]
+        }
+      ]
+    },
+    {
+      "id": "jaxon",
+      "name": "Jaxon",
+      "reviewed": false,
+      "ornament": {
+        "x": 766,
+        "y": 474,
+        "size": 100
+      },
+      "items": []
+    },
+    {
+      "id": "jeannie",
+      "name": "Jeannie",
+      "reviewed": false,
+      "ornament": {
+        "x": 930,
+        "y": 475,
+        "size": 100
+      },
+      "items": []
+    },
+    {
+      "id": "jennifer",
+      "name": "Jennifer",
+      "reviewed": false,
+      "ornament": {
+        "x": 267,
+        "y": 602,
+        "size": 100
+      },
+      "items": []
+    },
+    {
+      "id": "jill",
+      "name": "Jill",
+      "reviewed": false,
+      "ornament": {
+        "x": 423,
+        "y": 604,
+        "size": 100
+      },
+      "items": []
+    },
+    {
+      "id": "jr",
+      "name": "Jr",
+      "reviewed": false,
+      "ornament": {
+        "x": 585,
+        "y": 604,
+        "size": 100
+      },
+      "items": []
+    },
+    {
+      "id": "marilyn",
+      "name": "Marilyn",
+      "reviewed": false,
+      "ornament": {
+        "x": 747,
+        "y": 600,
+        "size": 100
+      },
+      "items": []
+    },
+    {
+      "id": "myrna",
+      "name": "Myrna",
+      "reviewed": false,
+      "ornament": {
+        "x": 914,
+        "y": 603,
+        "size": 100
+      },
+      "items": []
+    },
+    {
+      "id": "onyx",
+      "name": "Onyx",
+      "reviewed": false,
+      "ornament": {
+        "x": 180,
+        "y": 717,
+        "size": 100
+      },
+      "items": []
+    },
+    {
+      "id": "peyton",
+      "name": "Peyton",
+      "reviewed": false,
+      "ornament": {
+        "x": 376,
+        "y": 736,
+        "size": 100
+      },
+      "items": []
+    },
+    {
+      "id": "sheila",
+      "name": "Sheila",
+      "reviewed": true,
+      "ornament": {
+        "x": 560,
+        "y": 738,
+        "size": 100
+      },
+      "items": [
+        {
+          "title": "Pampered Chef Mini Serving Spatula",
+          "image": "assets/products/mini-serving-spatula.jpg",
+          "imageSource": "https://www.pamperedchef.com/iceberg/com/product/2622-1-lg.jpg",
+          "kind": "gift",
+          "links": [{"label": "View item", "url": "https://www.pamperedchef.com/shop/kitchen-tools/utensils/mini-serving-spatula/2622?queryID=a3e9f5c06aaabb1a5e6a0029478881af"}]
+        },
+        {
+          "title": "Murdle: Volume 1",
+          "image": "assets/products/murdle-volume-one.jpg",
+          "imageSource": "https://mpd-biblio-covers.imgix.net/9781250892317.jpg",
+          "kind": "gift",
+          "links": [{"label": "View item", "url": "https://a.co/d/0fjSvPdc"}]
+        },
+        {
+          "title": "EverFoams Women’s Fuzzy Open-Toe Slippers",
+          "image": "assets/products/everfoams-slippers.jpg",
+          "imageSource": "https://m.media-amazon.com/images/I/71WiLDzQawL._AC_SL1500_.jpg",
+          "kind": "gift",
+          "notes": "Women’s size 7–8 · Any color",
+          "links": [{"label": "View item", "url": "https://a.co/d/08Bx4Kj6"}]
+        },
+        {
+          "title": "Hot Tools 1½-inch Extended Barrel Curling Iron",
+          "image": "assets/products/hot-tools-curling-iron.jpg",
+          "imageSource": "https://m.media-amazon.com/images/I/51bFN5OBtkL._SL1500_.jpg",
+          "kind": "gift",
+          "links": [{"label": "View item", "url": "https://a.co/d/07dc9TQ2"}]
+        }
+      ]
+    },
+    {
+      "id": "steven",
+      "name": "Steven",
+      "reviewed": false,
+      "ornament": {
+        "x": 735,
+        "y": 736,
+        "size": 100
+      },
+      "items": []
+    },
+    {
+      "id": "taisie",
+      "name": "Taisie",
+      "reviewed": false,
+      "ornament": {
+        "x": 926,
+        "y": 741,
+        "size": 100
+      },
+      "items": []
+    },
+    {
+      "id": "trevor",
+      "name": "Trevor",
+      "reviewed": false,
+      "ornament": {
+        "x": 458,
+        "y": 835,
+        "size": 102
+      },
+      "items": []
+    },
+    {
+      "id": "velda",
+      "name": "Velda",
+      "reviewed": false,
+      "ornament": {
+        "x": 787,
+        "y": 838,
+        "size": 102
+      },
+      "items": []
+    }
+  ]
+}
