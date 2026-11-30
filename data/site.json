@@ -3,10 +3,10 @@
   "event": {
     "date": "",
     "time": "",
-    "location": "",
+    "location": "JR & Flora's House",
     "address": "",
     "mapUrl": "",
-    "intro": "This year’s plans are still coming together. Check back for the date, time, and place.",
+    "intro": "This year’s plans are still coming together. Check back for the date and time.",
     "notes": ""
   },
   "menuNote": "The Christmas menu is still being planned. Check back soon.",
@@ -29,6 +29,14 @@
           "imageSource": "https://m.media-amazon.com/images/I/71+DQ67yBVL._AC_SL1500_.jpg",
           "notes": "Size XL · Preferred colors: Navy, Black, Charcoal, Dark Green, or Dark Blue",
           "links": [{"url": "https://a.co/d/08uCjsnr"}]
+        },
+        {
+          "title": "Fruit of the Loom Eversoft Fleece Elastic-Bottom Sweatpants with Pockets",
+          "kind": "gift",
+          "image": "assets/products/adam-eversoft-sweatpants.jpg",
+          "imageSource": "https://m.media-amazon.com/images/I/71Lq-uAtv3L._AC_SL1500_.jpg",
+          "notes": "Size XL · Preferred colors: Grey Heather, Black, Black Heather, Navy, or Duffle Bag Green",
+          "links": [{"url": "https://a.co/d/07Zcez2L"}]
         }
       ]
     },
@@ -108,13 +116,22 @@
     {
       "id": "flora",
       "name": "Flora",
-      "reviewed": false,
+      "reviewed": true,
       "ornament": {
         "x": 834,
         "y": 349,
         "size": 100
       },
-      "items": []
+      "items": [
+        {
+          "title": "Flora’s Amazon Wishlist",
+          "kind": "wishlist",
+          "image": "assets/products/flora-wishlist-preview.jpg",
+          "imageSource": "https://m.media-amazon.com/images/I/41BrH4lxipL._SS135_.jpg",
+          "notes": "Browse the full list on Amazon.",
+          "links": [{"url": "https://www.amazon.com/hz/wishlist/ls/1AE18NQY1LKH?ref_=wl_share"}]
+        }
+      ]
     },
     {
       "id": "gage",
@@ -343,13 +360,30 @@
     {
       "id": "velda",
       "name": "Velda",
-      "reviewed": false,
+      "reviewed": true,
       "ornament": {
         "x": 787,
         "y": 838,
         "size": 102
       },
-      "items": []
+      "items": [
+        {
+          "title": "The Twillery Co. Aranda Wall-Mounted Bathroom Shelves",
+          "kind": "gift",
+          "image": "assets/products/velda-aranda-shelves.jpg",
+          "imageSource": "https://assets.wfcdn.com/im/11520144/resize-h800-w800%5Ecompr-r85/4000/400042562/Aranda%2BWall%2BBathroom%2BShelves.jpg",
+          "notes": "12″ W × 20″ H × 4″ D",
+          "links": [{"url": "https://www.wayfair.com/storage-organization/pdp/the-twillery-co-aranda-12-w-x-20-h-x-4-d-wall-mounted-bathroom-shelves-w004305831.html"}]
+        },
+        {
+          "title": "Evyan White Shoulders Eau de Cologne Spray",
+          "kind": "gift",
+          "image": "assets/products/velda-white-shoulders.jpg",
+          "imageSource": "https://m.media-amazon.com/images/I/61jqV8CUYkL._SL1500_.jpg",
+          "notes": "4.5 oz",
+          "links": [{"url": "https://a.co/d/0iELOL1P"}]
+        }
+      ]
     }
   ]
 }
