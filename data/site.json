@@ -3,7 +3,7 @@
   "event": {
     "date": "",
     "time": "",
-    "location": "JR & Flora's House",
+    "location": "Velda and Jeannies",
     "address": "",
     "mapUrl": "",
     "intro": "This year’s plans are still coming together. Check back for the date and time.",
@@ -209,24 +209,62 @@
     {
       "id": "jennifer",
       "name": "Jennifer",
-      "reviewed": false,
+      "reviewed": true,
       "ornament": {
         "x": 267,
         "y": 602,
         "size": 100
       },
-      "items": []
+      "items": [
+        {
+          "title": "Cash",
+          "kind": "cash",
+          "links": []
+        }
+      ]
     },
     {
       "id": "jill",
       "name": "Jill",
-      "reviewed": false,
+      "reviewed": true,
       "ornament": {
         "x": 423,
         "y": 604,
         "size": 100
       },
-      "items": []
+      "items": [
+        {
+          "title": "Fujifilm QuickSnap Disposable Cameras with Flash, 2-Pack",
+          "kind": "gift",
+          "image": "assets/products/jill-fujifilm-cameras.jpg",
+          "imageSource": "https://i5.walmartimages.com/seo/Fujifilm-Quicksnap-One-Time-Use-35mm-Camera-with-Flash-2-Pack_d75e6283-9d70-42a1-a093-c0fcefd4a92f.d6561c6bc1e6909359dcdf02691757c6.jpeg?odnBg=FFFFFF&odnHeight=573&odnWidth=573",
+          "links": [{"url": "https://www.walmart.com/ip/684211165?sid=7E6AB637-5384-4CFA-B793-C5DC9F7769C4"}]
+        },
+        {
+          "title": "Tyler Glamorous Wash Laundry Detergent Gift Set",
+          "kind": "gift",
+          "image": "assets/products/jill-glamorous-wash.jpg",
+          "imageSource": "https://i5.walmartimages.com/seo/Tyler-Laundry-Detergent-Liquid-4oz-Gift-Set-Diva-French-Market-High-Maintenance_4edaadae-2742-4628-9aed-87dca1f00f90.4b012f2545ba86353fbbea7395932218.jpeg",
+          "notes": "Any scent — I have never tried any!",
+          "links": [{"url": "https://a.co/d/0aAHGXuN"}]
+        },
+        {
+          "title": "Small Blanket for Bo",
+          "kind": "gift",
+          "image": "assets/products/jill-blanket-for-bo.jpg",
+          "imageSource": "https://images-na.ssl-images-amazon.com/images/I/517R2BZoAKL.jpg",
+          "notes": "A small blanket like these; the link is an example.",
+          "links": [{"url": "https://a.co/d/04HU2IyV"}]
+        },
+        {
+          "title": "Boar-Bristle Hairbrush",
+          "kind": "gift",
+          "image": "assets/products/jill-boar-bristle-brush.jpg",
+          "imageSource": "https://i.ebayimg.com/images/g/PQIAAeSwKUlpLgNC/s-l1200.jpg",
+          "notes": "Any boar-bristle brush; this is an example.",
+          "links": [{"url": "https://a.co/d/0d7pW1tO"}]
+        }
+      ]
     },
     {
       "id": "jr",
@@ -242,13 +280,19 @@
     {
       "id": "marilyn",
       "name": "Marilyn",
-      "reviewed": false,
+      "reviewed": true,
       "ornament": {
         "x": 747,
         "y": 600,
         "size": 100
       },
-      "items": []
+      "items": [
+        {
+          "title": "Gift Cards to Mary’s or Amazon",
+          "kind": "giftcard",
+          "links": []
+        }
+      ]
     },
     {
       "id": "myrna",
@@ -327,13 +371,19 @@
     {
       "id": "steven",
       "name": "Steven",
-      "reviewed": false,
+      "reviewed": true,
       "ornament": {
         "x": 735,
         "y": 736,
         "size": 100
       },
-      "items": []
+      "items": [
+        {
+          "title": "Cash",
+          "kind": "cash",
+          "links": []
+        }
+      ]
     },
     {
       "id": "taisie",
