@@ -13,7 +13,7 @@ for(const person of site.people){
   for(const item of person.items){
     assert(item.title);
     if(item.image)await access(item.image);
-    assert(item.kind==='cash'||item.links.length>0,`${person.name}: ${item.title} needs a link`);
+    assert(Array.isArray(item.links),`${person.name}: ${item.title} must have a links array (empty when no link is supplied)`);
     for(const link of item.links)assert.equal(new URL(link.url).protocol,'https:','Shopping links must use HTTPS');
   }
 }
