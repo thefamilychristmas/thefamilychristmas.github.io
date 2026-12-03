@@ -94,13 +94,41 @@
     {
       "id": "dale",
       "name": "Dale",
-      "reviewed": false,
+      "reviewed": true,
       "ornament": {
         "x": 514,
         "y": 352,
         "size": 100
       },
-      "items": []
+      "items": [
+        {
+          "title": "Gift Card to Whataburger or Amazon",
+          "kind": "giftcard",
+          "links": []
+        },
+        {
+          "title": "State Fair of Texas Big Tex Long Sleeve T-Shirt",
+          "kind": "gift",
+          "image": "assets/products/dale-big-tex-shirt.jpg",
+          "imageSource": "https://bigtexstore.com/cdn/shop/files/SFOTMT3095_2048x2048.jpg?v=1787153740",
+          "notes": "Size 2X",
+          "links": [{"url": "https://bigtexstore.com/collections/mens-apparel/products/sfotmt3095-state-fair-of-texas%C2%AE-big-tex%C2%AE-long-sleeve-t-shirt"}]
+        },
+        {
+          "title": "Liberty Root Oak Jigsaw Puzzle — 1000 Pieces",
+          "kind": "gift",
+          "image": "assets/products/dale-liberty-root-oak.jpg",
+          "imageSource": "https://fun-puzzle.com/cdn/shop/files/2_7a4c511d-24c6-462c-a7dd-e0e5800b7845.jpg?v=1782185576",
+          "links": [{"url": "https://fun-puzzle.com/products/liberty-root-oak?variant=47344137601155"}]
+        },
+        {
+          "title": "Spirit Lovers Jigsaw Puzzle — 1000 Pieces",
+          "kind": "gift",
+          "image": "assets/products/dale-spirit-lovers.jpg",
+          "imageSource": "https://fun-puzzle.com/cdn/shop/files/2_067a6fd8-e0c2-46f5-b86c-a27687bc1666.jpg?v=1789537858",
+          "links": [{"url": "https://fun-puzzle.com/products/spirit-lovers?_pos=2&_psq=day+of+dead&_psid=9aeaa13da&_ss=e"}]
+        }
+      ]
     },
     {
       "id": "devan",
@@ -198,13 +226,58 @@
     {
       "id": "jeannie",
       "name": "Jeannie",
-      "reviewed": false,
+      "reviewed": true,
       "ornament": {
         "x": 930,
         "y": 475,
         "size": 100
       },
-      "items": []
+      "items": [
+        {
+          "title": "Warm Vanilla Sugar Foaming Hand Soap",
+          "kind": "gift",
+          "image": "assets/products/jeannie-warm-vanilla-sugar-soap.jpg",
+          "imageSource": "https://xcdn.next.co.uk/common/items/default/default/itemimages/3_4Ratio/product/lge/Q22968s.jpg",
+          "links": [{"url": "https://www.bathandbodyworks.com/p/warm-vanilla-sugar-foaming-hand-soap-028009090"}]
+        },
+        {
+          "title": "Kitchen Lemon Cleansing Gel Hand Soap",
+          "kind": "gift",
+          "image": "assets/products/jeannie-kitchen-lemon-soap.jpg",
+          "imageSource": "https://www.bathandbodyworks.com/dw/image/v2/BBDL_PRD/on/demandware.static/-/Sites-master-catalog/default/dwe45ff4f0/hires/028031402.jpg?sw=1200&sh=1200",
+          "links": [{"url": "https://www.bathandbodyworks.com/p/kitchen-lemon-cleansing-gel-hand-soap-028031402"}]
+        },
+        {
+          "title": "Wall Calendar",
+          "kind": "gift",
+          "links": []
+        },
+        {
+          "title": "Butter Cookies",
+          "kind": "gift",
+          "notes": "Any brand",
+          "links": []
+        },
+        {
+          "title": "Amazon Gift Card",
+          "kind": "giftcard",
+          "links": []
+        },
+        {
+          "title": "Central Grocery Olive Salad",
+          "kind": "gift",
+          "image": "assets/products/jeannie-central-grocery-olive-salad.jpg",
+          "imageSource": "https://images.ibspot.com/w5edgpb8e54pjzfny75o4lqlruvm?format=jpeg&height=1500&width=1500",
+          "links": [{"url": "https://a.co/d/0gm5LWtF"}]
+        },
+        {
+          "title": "The Pioneer Woman Folk Geo Kitchen Towel Set",
+          "kind": "gift",
+          "image": "assets/products/jeannie-folk-geo-kitchen-towels.jpg",
+          "imageSource": "https://i5.walmartimages.com/seo/The-Pioneer-Woman-Folk-Geo-Kitchen-Towel-Set-Multicolor-16-W-x-28-L-2-Piece_09c0b37a-6b05-4829-8598-de7a9a0f28a1.cf2b2475c064d0600e50c5b1c270a158.jpeg",
+          "links": [{"url": "https://www.walmart.com/ip/5144655535?sid=05602F26-2A2D-4C51-8F1C-E385BFB847A0"}]
+        }
+      ]
     },
     {
       "id": "jennifer",
@@ -288,7 +361,7 @@
       },
       "items": [
         {
-          "title": "Gift Cards to Mary’s or Amazon",
+          "title": "Gift Cards to Macy’s or Amazon",
           "kind": "giftcard",
           "links": []
         }
