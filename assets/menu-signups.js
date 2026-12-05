@@ -23,7 +23,7 @@
       endpoint = new URL(config.apiUrl || '/api/menu-signups', location.href);
       if (endpoint.protocol !== 'https:' && endpoint.origin !== location.origin) throw new Error('Invalid signup URL');
     } catch { status.textContent = 'Sign-ups are not available yet. Please check back soon.'; return; }
-    let items = [], available = false, loading = false;
+    let items = [], available = false, loading = false, mutationVersion = 0, pendingSaves = 0;
     const showStatus = (message, error = false) => {
       status.textContent = message; status.classList.toggle('is-error', error);
     };
@@ -90,6 +90,7 @@
       form.append(codeLabel, code, actions, error); cell.append(form); (name || code).focus();
       form.addEventListener('submit', async event => {
         event.preventDefault(); if (!form.reportValidity()) return;
+        mutationVersion++; pendingSaves++;
         error.hidden = true; submit.disabled = true; back.disabled = true; submit.textContent = 'Saving…';
         try {
           const result = await request({action: cancel ? 'cancel' : 'claim', dishId: id,
@@ -111,17 +112,23 @@
           }
           code.value = ''; code.focus();
         } finally {
+          pendingSaves--;
           submit.disabled = false; back.disabled = false; submit.textContent = cancel ? 'Confirm cancellation' : 'Save';
         }
       });
     }
     async function refresh(quiet = false) {
-      if (loading) return; loading = true; refreshButton.disabled = true;
+      if (loading || pendingSaves) return;
+      const version = mutationVersion;
+      loading = true; refreshButton.disabled = true;
       try {
-        const result = await request(); accept(result);
+        const result = await request();
+        if (version !== mutationVersion) return;
+        accept(result);
         if (!result.available) showStatus('Sign-ups are not open yet. Please check back soon.');
         else if (!quiet) showStatus('Choose an open dish, then enter your name and the family code.');
       } catch {
+        if (version !== mutationVersion) return;
         available = false;
         // Avoid presenting stale sign-up controls while the service is unreachable.
         rows.forEach((row, index) => {
