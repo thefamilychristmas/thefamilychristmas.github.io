@@ -1,16 +1,30 @@
 {
   "year": 2026,
   "event": {
-    "date": "12-26-2026",
-    "time": "1:00 PM",
+    "date": "December 26, 2026",
+    "time": "1 PM",
     "location": "Velda and Jeannies",
     "address": "",
     "mapUrl": "",
-    "intro": "This year’s plans are still coming together. Check back for the date and time.",
+    "intro": "Join us for our family Christmas celebration.",
     "notes": ""
   },
-  "menuNote": "The Christmas menu is still being planned. Check back soon.",
-  "menu": [],
+  "menuNote": "A little of everyone’s cooking, all at one table. Choose an open dish and add your name to let everyone know what you’re bringing.",
+  "menuSignup": {"apiUrl": "https://family-christmas-menu-signups-2026.charlie-kelm-1857.chatgpt.site/api/menu-signups"},
+  "menu": [
+    {"food": "Brisket", "person": "Flora"},
+    {"food": "Potato Salad", "person": "Jeannie"},
+    {"food": "Baked Beans", "person": ""},
+    {"food": "Relish Tray", "person": ""},
+    {"food": "Hamburger Buns", "person": ""},
+    {"food": "Rolls", "person": ""},
+    {"food": "Mac n Cheese", "person": "Jamie"},
+    {"food": "Chips and Dip", "person": "Sheila"},
+    {"food": "Peach Cobbler", "person": ""},
+    {"food": "Apple Pie", "person": ""},
+    {"food": "Dessert", "person": ""},
+    {"food": "Drinks + Ice", "person": ""}
+  ],
   "people": [
     {
       "id": "adam",
@@ -215,13 +229,22 @@
     {
       "id": "jaxon",
       "name": "Jaxon",
-      "reviewed": false,
+      "reviewed": true,
       "ornament": {
         "x": 766,
         "y": 474,
         "size": 100
       },
-      "items": []
+      "items": [
+        {
+          "title": "Jaxon’s Amazon Wishlist",
+          "kind": "wishlist",
+          "image": "assets/products/jaxon-wishlist-preview.jpg",
+          "imageSource": "https://m.media-amazon.com/images/I/516AAtn695L._SS135_.jpg",
+          "notes": "Browse his full list on Amazon.",
+          "links": [{"url": "https://www.amazon.com/hz/wishlist/ls/1DIRGEX6E6BG9?ref_=wl_share"}]
+        }
+      ]
     },
     {
       "id": "jeannie",
@@ -290,6 +313,14 @@
       },
       "items": [
         {
+          "title": "Jennifer’s Amazon Wishlist",
+          "kind": "wishlist",
+          "image": "assets/products/jennifer-wishlist-preview.jpg",
+          "imageSource": "https://m.media-amazon.com/images/I/51j7tcoNIGL._SS135_.jpg",
+          "notes": "Browse her full list on Amazon.",
+          "links": [{"url": "https://www.amazon.com/hz/wishlist/ls/AHYQAWXQQDB3?ref_=wl_share"}]
+        },
+        {
           "title": "Cash",
           "kind": "cash",
           "links": []
@@ -342,13 +373,22 @@
     {
       "id": "jr",
       "name": "Jr",
-      "reviewed": false,
+      "reviewed": true,
       "ornament": {
         "x": 585,
         "y": 604,
         "size": 100
       },
-      "items": []
+      "items": [
+        {
+          "title": "Jr’s Amazon Wishlist",
+          "kind": "wishlist",
+          "image": "assets/products/jr-wishlist-preview.jpg",
+          "imageSource": "https://m.media-amazon.com/images/I/31zxRUWja4L._SS135_.jpg",
+          "notes": "Browse his full list on Amazon.",
+          "links": [{"url": "https://www.amazon.com/hz/wishlist/ls/1Q7Q7ELQ9SHN3?ref_=wl_share"}]
+        }
+      ]
     },
     {
       "id": "marilyn",
@@ -452,6 +492,14 @@
       },
       "items": [
         {
+          "title": "Steven’s Amazon Wishlist",
+          "kind": "wishlist",
+          "image": "assets/products/steven-wishlist-preview.jpg",
+          "imageSource": "https://m.media-amazon.com/images/I/31qwhVCZhVL._SS135_.jpg",
+          "notes": "Browse his full list on Amazon.",
+          "links": [{"url": "https://www.amazon.com/hz/wishlist/ls/311TD09Y1TVSE?ref_=wl_share"}]
+        },
+        {
           "title": "Cash",
           "kind": "cash",
           "links": []
@@ -461,13 +509,22 @@
     {
       "id": "taisie",
       "name": "Taisie",
-      "reviewed": false,
+      "reviewed": true,
       "ornament": {
         "x": 926,
         "y": 741,
         "size": 100
       },
-      "items": []
+      "items": [
+        {
+          "title": "Taisie’s Amazon Wishlist",
+          "kind": "wishlist",
+          "image": "assets/products/taisie-wishlist-preview-v2.jpg",
+          "imageSource": "https://m.media-amazon.com/images/I/51OlKcysGjL._SS135_.jpg",
+          "notes": "Browse the full list on Amazon.",
+          "links": [{"url": "https://www.amazon.com/hz/wishlist/ls/VCEMA74A9LH3?ref_=wl_share"}]
+        }
+      ]
     },
     {
       "id": "trevor",

@@ -1,0 +1,10 @@
+{
+  "projectId": "appgprj_6b145983c9788191853b1e297cfd81f2",
+  "serviceUrl": "https://family-christmas-menu-signups-2026.charlie-kelm-1857.chatgpt.site",
+  "apiPath": "/api/menu-signups",
+  "access": "public-with-family-code-for-changes",
+  "versionId": "appgprj_6b145983c9788191853b1e297cfd81f2~appgver_e260126ef5808191bf5a3764cb029056",
+  "deploymentId": "appgdep_6b145d9794e88191935f9976970986fd",
+  "websiteOrigin": "https://thefamilychristmas.github.io",
+  "publicActivationPendingApproval": false
+}

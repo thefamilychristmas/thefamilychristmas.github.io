@@ -1,0 +1,15 @@
+import {readFile, writeFile, mkdir, cp} from 'node:fs/promises';
+import path from 'node:path';
+import vm from 'node:vm';
+const root = process.cwd();
+const core = await readFile(path.join(root, 'server/menu-signups-core.mjs'), 'utf8');
+const worker = await readFile(path.join(root, 'backend/worker.mjs'), 'utf8');
+const snapshot = JSON.parse(await readFile(path.join(root, 'backend/menu-snapshot.json'), 'utf8'));
+const source = `const menuSnapshot = ${JSON.stringify(snapshot)};\n` + core + '\n' + worker.replace(/^import .*;\r?\n/gm, '');
+new vm.SourceTextModule(source);
+await mkdir(path.join(root, 'dist/server'), {recursive: true});
+await mkdir(path.join(root, 'dist/.openai'), {recursive: true});
+await writeFile(path.join(root, 'dist/server/index.js'), source);
+await cp(path.join(root, '.openai/hosting.json'), path.join(root, 'dist/.openai/hosting.json'));
+await cp(path.join(root, 'drizzle'), path.join(root, 'dist/.openai/drizzle'), {recursive: true});
+console.log('Built signup Worker with D1 schema and menu snapshot; no family code in source.');

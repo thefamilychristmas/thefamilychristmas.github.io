@@ -1,0 +1,12 @@
+{
+  "name": "family-christmas-signups",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-11-01",
+  "vars": {"SITE_ORIGIN": "https://thefamilychristmas.github.io"},
+  "d1_databases": [{
+    "binding": "DB",
+    "database_name": "family-christmas-signups",
+    "database_id": "REPLACE_WITH_CREATED_DATABASE_ID",
+    "migrations_dir": "migrations"
+  }]
+}
