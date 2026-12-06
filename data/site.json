@@ -446,13 +446,27 @@
     {
       "id": "peyton",
       "name": "Peyton",
-      "reviewed": false,
+      "reviewed": true,
       "ornament": {
         "x": 376,
         "y": 736,
         "size": 100
       },
-      "items": []
+      "items": [
+        {
+          "title": "Peyton’s Amazon Wishlist",
+          "kind": "wishlist",
+          "image": "assets/products/peyton-wishlist-preview.jpg",
+          "imageSource": "https://m.media-amazon.com/images/I/41WY+nRx5xL._SS135_.jpg",
+          "notes": "Browse the full list on Amazon.",
+          "links": [{"url": "https://www.amazon.com/hz/wishlist/ls/316INV5653QQZ?ref_=wl_share"}]
+        },
+        {
+          "title": "Cash",
+          "kind": "cash",
+          "links": []
+        }
+      ]
     },
     {
       "id": "sheila",
