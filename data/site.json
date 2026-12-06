@@ -147,13 +147,22 @@
     {
       "id": "devan",
       "name": "Devan",
-      "reviewed": false,
+      "reviewed": true,
       "ornament": {
         "x": 674,
         "y": 346,
         "size": 100
       },
-      "items": []
+      "items": [
+        {
+          "title": "Devan’s Amazon Wishlist",
+          "kind": "wishlist",
+          "image": "assets/products/devan-wishlist-preview.jpg",
+          "imageSource": "https://m.media-amazon.com/images/I/41g8dCoMrML._SS135_.jpg",
+          "notes": "Browse the full list on Amazon.",
+          "links": [{"url": "https://www.amazon.com/hz/wishlist/ls/207A6ZHMPUXD6?ref_=wl_share"}]
+        }
+      ]
     },
     {
       "id": "flora",
