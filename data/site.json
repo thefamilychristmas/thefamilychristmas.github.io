@@ -426,13 +426,22 @@
     {
       "id": "onyx",
       "name": "Onyx",
-      "reviewed": false,
+      "reviewed": true,
       "ornament": {
         "x": 180,
         "y": 717,
         "size": 100
       },
-      "items": []
+      "items": [
+        {
+          "title": "Onyx’s Amazon Wishlist",
+          "kind": "wishlist",
+          "image": "assets/products/onyx-wishlist-preview.jpg",
+          "imageSource": "https://m.media-amazon.com/images/I/51ZZPhrgMDL._SS135_.jpg",
+          "notes": "Browse the full list on Amazon.",
+          "links": [{"url": "https://www.amazon.com/hz/wishlist/ls/IYTJVC21QXJB?ref_=wl_share"}]
+        }
+      ]
     },
     {
       "id": "peyton",
