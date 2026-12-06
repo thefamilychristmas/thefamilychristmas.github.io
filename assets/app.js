@@ -61,7 +61,6 @@
       } else heading.textContent = item.title;
       copy.append(heading);
       if (item.search) copy.append(element('p', 'gift-search-note', 'Browse options; an exact item link hasn’t been provided.'));
-      if (item.kind === 'cash') copy.append(element('p', 'cash-note', 'No shopping link needed.'));
       if (item.notes) copy.append(element('p', 'gift-search-note', item.notes));
       row.append(thumbnail(item), copy); list.append(row);
     });
