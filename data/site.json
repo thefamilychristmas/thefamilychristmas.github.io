@@ -410,13 +410,18 @@
     {
       "id": "myrna",
       "name": "Myrna",
-      "reviewed": false,
+      "reviewed": true,
       "ornament": {
         "x": 914,
         "y": 603,
         "size": 100
       },
-      "items": []
+      "items": [
+        {"title": "Flat Curling Iron", "kind": "gift", "links": []},
+        {"title": "Petite Large Sweatsuit", "kind": "gift", "links": []},
+        {"title": "Size 16 Jeans w/ elastic", "kind": "gift", "links": []},
+        {"title": "Gift Cards to: Whataburger, Texas Road House, Canes, El Fenix, KC etc", "kind": "giftcard", "links": []}
+      ]
     },
     {
       "id": "onyx",
