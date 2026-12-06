@@ -201,6 +201,11 @@
           "imageSource": "https://m.media-amazon.com/images/I/41QziX3QteL._SS135_.jpg",
           "notes": "Browse his full list on Amazon.",
           "links": [{"url": "https://www.amazon.com/hz/wishlist/ls/1UPTL5MMPJNNV?ref_=wl_share"}]
+        },
+        {
+          "title": "Cash - Saving for a car",
+          "kind": "cash",
+          "links": []
         }
       ]
     },
