@@ -23,6 +23,7 @@ for(let i=0;i<site.people.length;i++)for(let j=i+1;j<site.people.length;j++){
   assert(Math.hypot(a.x-b.x,a.y-b.y)>(a.size+b.size)/2,`${site.people[i].name}/${site.people[j].name} targets overlap`);
 }
 new vm.Script(await readFile('assets/app.js','utf8'));
+new vm.Script(await readFile('assets/menu-signups.js','utf8'));
 const html=await readFile('index.html','utf8');
 for(const match of html.matchAll(/(?:src|href)="(assets\/[^"#]+)"/g))await access(match[1]);
 for(const file of ['menu.html','local.html'])assert((await readFile(file,'utf8')).includes('index.html#'));

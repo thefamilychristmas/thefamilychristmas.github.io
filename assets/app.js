@@ -61,7 +61,6 @@
       } else heading.textContent = item.title;
       copy.append(heading);
       if (item.search) copy.append(element('p', 'gift-search-note', 'Browse options; an exact item link hasn’t been provided.'));
-      if (item.kind === 'cash') copy.append(element('p', 'cash-note', 'No shopping link needed.'));
       if (item.notes) copy.append(element('p', 'gift-search-note', item.notes));
       row.append(thumbnail(item), copy); list.append(row);
     });
@@ -112,7 +111,14 @@
     if (event.notes) { $('event-extra').textContent = event.notes; $('event-extra').hidden = false; }
     $('menu-note').textContent = data.menuNote;
     document.querySelector('.menu-table').hidden = !data.menu.length;
-    data.menu.forEach(item => { const row = element('tr'); row.append(element('td', '', item.food), element('td', item.person ? '' : 'unassigned', item.person || 'Still needs a cook')); $('menu-items').append(row); });
+    data.menu.forEach(item => {
+      const row = element('tr');
+      const dish = element('th', 'menu-dish', item.food); dish.scope = 'row';
+      const bringing = element('td', 'menu-bringing');
+      bringing.append(element('span', item.person ? 'menu-person' : 'menu-needed', item.person || 'Still needed'));
+      row.append(dish, bringing); $('menu-items').append(row);
+    });
+    window.FamilyMenuSignups?.init(data.menu, data.menuSignup);
     picker.addEventListener('change', () => { if (picker.value) selectPerson(picker.value, picker, true); else closeWishlist(); });
     $('close-wishlist').addEventListener('click', closeWishlist);
     panel.addEventListener('cancel', event => { event.preventDefault(); closeWishlist(); });

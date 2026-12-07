@@ -7,7 +7,7 @@
   <title>Family Christmas · Family</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/christmas-room.webp" as="image" fetchpriority="high">
-  <link rel="stylesheet" href="assets/site.css"><link rel="stylesheet" href="assets/mobile-tree.css"><script defer src="assets/app.js"></script>
+  <link rel="stylesheet" href="assets/site.css"><link rel="stylesheet" href="assets/mobile-tree.css"><link rel="stylesheet" href="assets/menu.css"><script defer src="assets/menu-signups.js"></script><script defer src="assets/app.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#family-picker">Skip to family names</a>
@@ -34,14 +34,14 @@
       <p class="tree-quote">The best gifts are the people gathered around the tree.</p>
     </section>
     <section id="gathering-view" class="details-view" aria-labelledby="gathering-title" hidden><div class="details-shell">
-      <p class="eyebrow">The best part is being together</p><h1 id="gathering-title">Our Family Christmas</h1><p class="section-intro" id="gathering-note">This year’s plans are still coming together.</p>
-      <dl class="gathering-facts"><div><dt>Date</dt><dd id="event-date">To be confirmed</dd></div><div><dt>Time</dt><dd id="event-time">To be confirmed</dd></div><div><dt>Location</dt><dd id="event-location">Velda and Jeannies</dd></div></dl>
+      <p class="eyebrow">The best part is being together</p><h1 id="gathering-title">Our Family Christmas</h1><p class="section-intro" id="gathering-note">Join us for our family Christmas celebration.</p>
+      <dl class="gathering-facts"><div><dt>Date</dt><dd id="event-date">December 26, 2026</dd></div><div><dt>Time</dt><dd id="event-time">1 PM</dd></div><div><dt>Location</dt><dd id="event-location">Velda and Jeannies</dd></div></dl>
       <p id="event-address" hidden></p><a id="directions-link" class="button" target="_blank" rel="noopener noreferrer" hidden>Get directions</a><div id="event-extra" class="event-extra" hidden></div><a class="text-link" href="#menu">See what’s on the menu</a>
     </div></section>
-    <section id="menu-view" class="details-view" aria-labelledby="menu-title" hidden><div class="details-shell menu-shell"><p class="eyebrow">Made with love. Shared with everyone.</p><h1 id="menu-title">At the Christmas table</h1><p class="section-intro" id="menu-note"></p><table class="menu-table"><thead><tr><th scope="col">On the menu</th><th scope="col">Who’s bringing it</th></tr></thead><tbody id="menu-items"></tbody></table></div></section>
+    <section id="menu-view" class="details-view" aria-labelledby="menu-title" hidden><div class="details-shell menu-shell"><p class="eyebrow">Made with love. Shared with everyone.</p><h1 id="menu-title">At the Christmas table</h1><p class="section-intro" id="menu-note"></p><div class="menu-signup-toolbar"><p id="menu-signup-summary"></p><button id="refresh-menu-signups" class="menu-refresh" type="button" hidden>Refresh sign-ups</button></div><p id="menu-signup-status" class="menu-signup-status" role="status" aria-live="polite"></p><table class="menu-table"><thead><tr><th scope="col">On the menu</th><th scope="col">Who’s bringing it</th></tr></thead><tbody id="menu-items"></tbody></table></div></section>
     <div id="load-error" class="load-error" role="alert" hidden><h2>We couldn’t load the family lists.</h2><p>Please refresh the page to try again.</p><button class="button" type="button" onclick="location.reload()">Try again</button></div>
   </main>
-  <footer class="site-footer"><a href="#gathering" id="footer-date">Date to be confirmed</a><span aria-hidden="true">·</span><a href="#gathering" id="footer-time">Time to be confirmed</a><span aria-hidden="true">·</span><a href="#gathering" id="footer-place">Velda and Jeannies</a></footer>
+  <footer class="site-footer"><a href="#gathering" id="footer-date">December 26, 2026</a><span aria-hidden="true">·</span><a href="#gathering" id="footer-time">1 PM</a><span aria-hidden="true">·</span><a href="#gathering" id="footer-place">Velda and Jeannies</a></footer>
   <p id="screen-reader-status" class="visually-hidden" role="status" aria-live="polite"></p>
   <noscript><div class="load-error">This tree needs JavaScript to open the wishlists. Please enable JavaScript in your browser.</div></noscript>
 </body>

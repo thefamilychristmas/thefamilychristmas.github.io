@@ -1,16 +1,30 @@
 {
   "year": 2026,
   "event": {
-    "date": "12-26-2026",
-    "time": "1:00 PM",
+    "date": "December 26, 2026",
+    "time": "1 PM",
     "location": "Velda and Jeannies",
     "address": "",
     "mapUrl": "",
-    "intro": "This year’s plans are still coming together. Check back for the date and time.",
+    "intro": "Join us for our family Christmas celebration.",
     "notes": ""
   },
-  "menuNote": "The Christmas menu is still being planned. Check back soon.",
-  "menu": [],
+  "menuNote": "A little of everyone’s cooking, all at one table. Choose an open dish and add your name to let everyone know what you’re bringing.",
+  "menuSignup": {"apiUrl": "https://family-christmas-menu-signups-2026.charlie-kelm-1857.chatgpt.site/api/menu-signups"},
+  "menu": [
+    {"food": "Brisket", "person": "Flora"},
+    {"food": "Potato Salad", "person": "Jeannie"},
+    {"food": "Baked Beans", "person": ""},
+    {"food": "Relish Tray", "person": ""},
+    {"food": "Hamburger Buns", "person": ""},
+    {"food": "Rolls", "person": ""},
+    {"food": "Mac n Cheese", "person": "Jamie"},
+    {"food": "Chips and Dip", "person": "Sheila"},
+    {"food": "Peach Cobbler", "person": ""},
+    {"food": "Apple Pie", "person": ""},
+    {"food": "Dessert", "person": ""},
+    {"food": "Drinks + Ice", "person": ""}
+  ],
   "people": [
     {
       "id": "adam",
@@ -73,8 +87,8 @@
         {
           "title": "Cameron’s Amazon Wishlist",
           "kind": "wishlist",
-          "image": "assets/products/cameron-wishlist-preview.jpg",
-          "imageSource": "https://m.media-amazon.com/images/I/41WY4aAoRLL._SS135_.jpg",
+          "image": "assets/products/cameron-wishlist-preview-3083bbc3.jpg",
+          "imageSource": "https://m.media-amazon.com/images/I/41jbqsnWXdL._SS135_.jpg",
           "notes": "Browse the full list on Amazon.",
           "links": [{"url": "https://www.amazon.com/hz/wishlist/ls/3CDQN6ZC4QP75?ref_=wl_share"}]
         }
@@ -133,13 +147,22 @@
     {
       "id": "devan",
       "name": "Devan",
-      "reviewed": false,
+      "reviewed": true,
       "ornament": {
         "x": 674,
         "y": 346,
         "size": 100
       },
-      "items": []
+      "items": [
+        {
+          "title": "Devan’s Amazon Wishlist",
+          "kind": "wishlist",
+          "image": "assets/products/devan-wishlist-preview.jpg",
+          "imageSource": "https://m.media-amazon.com/images/I/41g8dCoMrML._SS135_.jpg",
+          "notes": "Browse the full list on Amazon.",
+          "links": [{"url": "https://www.amazon.com/hz/wishlist/ls/207A6ZHMPUXD6?ref_=wl_share"}]
+        }
+      ]
     },
     {
       "id": "flora",
@@ -154,8 +177,8 @@
         {
           "title": "Flora’s Amazon Wishlist",
           "kind": "wishlist",
-          "image": "assets/products/flora-wishlist-preview.jpg",
-          "imageSource": "https://m.media-amazon.com/images/I/41BrH4lxipL._SS135_.jpg",
+          "image": "assets/products/flora-wishlist-preview-05554f5d.jpg",
+          "imageSource": "https://m.media-amazon.com/images/I/41JLSR8ByWL._SS135_.jpg",
           "notes": "Browse the full list on Amazon.",
           "links": [{"url": "https://www.amazon.com/hz/wishlist/ls/1AE18NQY1LKH?ref_=wl_share"}]
         }
@@ -174,10 +197,15 @@
         {
           "title": "Gage’s Amazon Wishlist",
           "kind": "wishlist",
-          "image": "assets/products/gage-wishlist-preview.jpg",
-          "imageSource": "https://m.media-amazon.com/images/I/41QziX3QteL._SS135_.jpg",
+          "image": "assets/products/gage-wishlist-preview-c3e8e5dd.jpg",
+          "imageSource": "https://m.media-amazon.com/images/I/41TrCISk7VL._SS135_.jpg",
           "notes": "Browse his full list on Amazon.",
           "links": [{"url": "https://www.amazon.com/hz/wishlist/ls/1UPTL5MMPJNNV?ref_=wl_share"}]
+        },
+        {
+          "title": "Cash - Saving for a car",
+          "kind": "cash",
+          "links": []
         }
       ]
     },
@@ -205,8 +233,8 @@
         {
           "title": "Jamie’s Amazon Wishlist",
           "kind": "wishlist",
-          "image": "assets/products/jamie-wishlist-preview-v2.jpg",
-          "imageSource": "https://m.media-amazon.com/images/I/41nVN9EGw6L._SS135_.jpg",
+          "image": "assets/products/jamie-wishlist-preview-7f6cf420.jpg",
+          "imageSource": "https://m.media-amazon.com/images/I/41JYXQRECRL._SS135_.jpg",
           "notes": "Browse the full list on Amazon.",
           "links": [{"url": "https://www.amazon.com/hz/wishlist/ls/3DESBQRZSO06Y?ref_=wl_share"}]
         }
@@ -215,13 +243,22 @@
     {
       "id": "jaxon",
       "name": "Jaxon",
-      "reviewed": false,
+      "reviewed": true,
       "ornament": {
         "x": 766,
         "y": 474,
         "size": 100
       },
-      "items": []
+      "items": [
+        {
+          "title": "Jaxon’s Amazon Wishlist",
+          "kind": "wishlist",
+          "image": "assets/products/jaxon-wishlist-preview-c8518ee3.jpg",
+          "imageSource": "https://m.media-amazon.com/images/I/51Xpt52+jtL._SS135_.jpg",
+          "notes": "Browse his full list on Amazon.",
+          "links": [{"url": "https://www.amazon.com/hz/wishlist/ls/1DIRGEX6E6BG9?ref_=wl_share"}]
+        }
+      ]
     },
     {
       "id": "jeannie",
@@ -290,6 +327,14 @@
       },
       "items": [
         {
+          "title": "Jennifer’s Amazon Wishlist",
+          "kind": "wishlist",
+          "image": "assets/products/jennifer-wishlist-preview.jpg",
+          "imageSource": "https://m.media-amazon.com/images/I/51j7tcoNIGL._SS135_.jpg",
+          "notes": "Browse her full list on Amazon.",
+          "links": [{"url": "https://www.amazon.com/hz/wishlist/ls/AHYQAWXQQDB3?ref_=wl_share"}]
+        },
+        {
           "title": "Cash",
           "kind": "cash",
           "links": []
@@ -342,13 +387,22 @@
     {
       "id": "jr",
       "name": "Jr",
-      "reviewed": false,
+      "reviewed": true,
       "ornament": {
         "x": 585,
         "y": 604,
         "size": 100
       },
-      "items": []
+      "items": [
+        {
+          "title": "Jr’s Amazon Wishlist",
+          "kind": "wishlist",
+          "image": "assets/products/jr-wishlist-preview.jpg",
+          "imageSource": "https://m.media-amazon.com/images/I/31zxRUWja4L._SS135_.jpg",
+          "notes": "Browse his full list on Amazon.",
+          "links": [{"url": "https://www.amazon.com/hz/wishlist/ls/1Q7Q7ELQ9SHN3?ref_=wl_share"}]
+        }
+      ]
     },
     {
       "id": "marilyn",
@@ -370,35 +424,63 @@
     {
       "id": "myrna",
       "name": "Myrna",
-      "reviewed": false,
+      "reviewed": true,
       "ornament": {
         "x": 914,
         "y": 603,
         "size": 100
       },
-      "items": []
+      "items": [
+        {"title": "Flat Curling Iron", "kind": "gift", "links": []},
+        {"title": "Petite Large Sweatsuit", "kind": "gift", "links": []},
+        {"title": "Size 16 Jeans w/ elastic", "kind": "gift", "links": []},
+        {"title": "Gift Cards to: Whataburger, Texas Road House, Canes, El Fenix, KC etc", "kind": "giftcard", "links": []}
+      ]
     },
     {
       "id": "onyx",
       "name": "Onyx",
-      "reviewed": false,
+      "reviewed": true,
       "ornament": {
         "x": 180,
         "y": 717,
         "size": 100
       },
-      "items": []
+      "items": [
+        {
+          "title": "Onyx’s Amazon Wishlist",
+          "kind": "wishlist",
+          "image": "assets/products/onyx-wishlist-preview.jpg",
+          "imageSource": "https://m.media-amazon.com/images/I/51ZZPhrgMDL._SS135_.jpg",
+          "notes": "Browse the full list on Amazon.",
+          "links": [{"url": "https://www.amazon.com/hz/wishlist/ls/IYTJVC21QXJB?ref_=wl_share"}]
+        }
+      ]
     },
     {
       "id": "peyton",
       "name": "Peyton",
-      "reviewed": false,
+      "reviewed": true,
       "ornament": {
         "x": 376,
         "y": 736,
         "size": 100
       },
-      "items": []
+      "items": [
+        {
+          "title": "Peyton’s Amazon Wishlist",
+          "kind": "wishlist",
+          "image": "assets/products/peyton-wishlist-preview.jpg",
+          "imageSource": "https://m.media-amazon.com/images/I/41WY+nRx5xL._SS135_.jpg",
+          "notes": "Browse the full list on Amazon.",
+          "links": [{"url": "https://www.amazon.com/hz/wishlist/ls/316INV5653QQZ?ref_=wl_share"}]
+        },
+        {
+          "title": "Cash",
+          "kind": "cash",
+          "links": []
+        }
+      ]
     },
     {
       "id": "sheila",
@@ -452,6 +534,14 @@
       },
       "items": [
         {
+          "title": "Steven’s Amazon Wishlist",
+          "kind": "wishlist",
+          "image": "assets/products/steven-wishlist-preview.jpg",
+          "imageSource": "https://m.media-amazon.com/images/I/31qwhVCZhVL._SS135_.jpg",
+          "notes": "Browse his full list on Amazon.",
+          "links": [{"url": "https://www.amazon.com/hz/wishlist/ls/311TD09Y1TVSE?ref_=wl_share"}]
+        },
+        {
           "title": "Cash",
           "kind": "cash",
           "links": []
@@ -461,13 +551,22 @@
     {
       "id": "taisie",
       "name": "Taisie",
-      "reviewed": false,
+      "reviewed": true,
       "ornament": {
         "x": 926,
         "y": 741,
         "size": 100
       },
-      "items": []
+      "items": [
+        {
+          "title": "Taisie’s Amazon Wishlist",
+          "kind": "wishlist",
+          "image": "assets/products/taisie-wishlist-preview-v2.jpg",
+          "imageSource": "https://m.media-amazon.com/images/I/51OlKcysGjL._SS135_.jpg",
+          "notes": "Browse the full list on Amazon.",
+          "links": [{"url": "https://www.amazon.com/hz/wishlist/ls/VCEMA74A9LH3?ref_=wl_share"}]
+        }
+      ]
     },
     {
       "id": "trevor",

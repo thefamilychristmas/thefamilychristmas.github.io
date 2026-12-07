@@ -1,0 +1,15 @@
+import {readFile, writeFile, mkdir, cp} from 'node:fs/promises';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const destination = path.resolve(process.argv[2] || path.join(root, '../signup-service'));
+if (destination !== path.resolve(root, '../signup-service')) throw new Error('Use the dedicated sibling signup-service checkout.');
+for (const directory of ['backend', 'server', 'scripts', 'drizzle']) await mkdir(path.join(destination, directory), {recursive: true});
+await cp(path.join(root, 'backend/worker.mjs'), path.join(destination, 'backend/worker.mjs'));
+await cp(path.join(root, 'server/menu-signups-core.mjs'), path.join(destination, 'server/menu-signups-core.mjs'));
+await cp(path.join(root, 'backend/build-service.mjs'), path.join(destination, 'scripts/build.mjs'));
+await cp(path.join(root, 'backend/migrations/0001_menu_claims.sql'), path.join(destination, 'drizzle/0001_menu_claims.sql'));
+const site = JSON.parse(await readFile(path.join(root, 'data/site.json'), 'utf8'));
+await writeFile(path.join(destination, 'backend/menu-snapshot.json'), JSON.stringify({year:site.year, menu:site.menu}, null, 2) + '\n');
+await writeFile(path.join(destination, 'package.json'), JSON.stringify({name:'family-christmas-signup-service',private:true,type:'module',scripts:{build:'node --experimental-vm-modules scripts/build.mjs'}}, null, 2) + '\n');
+console.log('Prepared signup service from GitHub source. Website files and saved local claims were not copied.');
