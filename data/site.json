@@ -212,13 +212,24 @@
     {
       "id": "glenn",
       "name": "Glenn",
-      "reviewed": false,
+      "reviewed": true,
       "ornament": {
         "x": 426,
         "y": 455,
         "size": 100
       },
-      "items": []
+      "items": [
+        {
+          "title": "Black Belt Size 38",
+          "kind": "gift",
+          "links": []
+        },
+        {
+          "title": "Gift Card: Whataburger, Canes, KC and El Fenix",
+          "kind": "giftcard",
+          "links": []
+        }
+      ]
     },
     {
       "id": "jamie",
